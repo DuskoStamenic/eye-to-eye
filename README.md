@@ -2,6 +2,8 @@
 
 An endless cinematic zoom. Scroll from a man's portrait into his eye, down through cells and DNA, out into the universe, then back to Earth, Europe and Novi Sad, and to the same man again.
 
+**[See it live](https://duskostamenic.github.io/eye-to-eye/)**
+
 ## Run it
 
 Plain HTML, CSS and JavaScript with WebGL 2, and no build step. The images must come from a web server, so opening `index.html` straight from disk will not work:
