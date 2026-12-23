@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Eye to Eye</title>
+<meta name="claude:search" content="An endless cinematic zoom. Scroll to fall from a man's portrait into his eye, through cells and DNA, out into the universe, back to Earth, Europe and Novi Sad, and to the same man again. Full-screen, dark, with optional sound and autoplay. Also known as an infinite scroll, infinite zoom or Powers of Ten style loop.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view" tabindex="0" aria-label="Endless zoom. Scroll, drag or use the arrow keys to travel."></canvas>
+<main>
+  <h1 id="title">Eye to Eye</h1>
+  <details id="credits"><summary>Credits</summary><p>The man is fictional: he and the scenes on the quay, inside the eye and among the stars were made with an AI image model. The cosmic web is a computed simulation. Earth and Europe: NASA Blue Marble and VIIRS clouds, 20 June 2022, via NASA GIBS. Serbia to Novi Sad: contains modified Copernicus Sentinel-2 data, 2023 and 2024. Not to scale between every step.</p></details>
+  <p id="hint">Scroll to fall in</p>
+  <div id="place" aria-live="polite"><strong id="name"></strong><span id="size"></span></div>
+  <nav>
+    <button id="sound" aria-pressed="false">Sound</button>
+    <button id="auto" aria-pressed="false">Autoplay</button>
+    <svg id="ring" viewBox="-40 -40 80 80" role="slider" tabindex="0" aria-label="Position in the loop" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+      <circle class="track" r="30"/><g id="ticks"></g><path id="arc"/><circle id="dot" r="4.5"/><text id="lap" y="6">1</text>
+    </svg>
+  </nav>
+</main>
+<div id="load"><div><p>Eye to Eye</p><i><b id="bar"></b></i><span id="msg">Loading the journey</span></div></div>
+<script src="frames.js"></script>
+<script src="shaders.js"></script>
+<script src="sound.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
